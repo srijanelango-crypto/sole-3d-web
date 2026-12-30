@@ -1,0 +1,114 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #101010;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 7%;
+  border-bottom: 1px solid #333;
+}
+
+.navbar h2 {
+  letter-spacing: 3px;
+}
+
+.navbar span {
+  color: #aaa;
+  font-size: 12px;
+}
+
+.main-container {
+  min-height: 75vh;
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  align-items: center;
+  padding: 50px 7%;
+  gap: 30px;
+}
+
+.tag {
+  color: #aaa;
+  font-size: 12px;
+  letter-spacing: 3px;
+}
+
+.shoe-info h1 {
+  font-size: clamp(35px, 5vw, 60px);
+  margin: 25px 0;
+}
+
+.category {
+  color: #aaa;
+  margin-bottom: 20px;
+}
+
+.description {
+  color: #bbb;
+  line-height: 1.8;
+  max-width: 400px;
+  margin-bottom: 30px;
+}
+
+.shoe-info label {
+  display: block;
+  font-size: 12px;
+  margin-bottom: 12px;
+  letter-spacing: 2px;
+}
+
+.shoe-info select {
+  padding: 15px;
+  width: 100%;
+  max-width: 350px;
+  background: #222;
+  color: white;
+  border: 1px solid #555;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.viewer-container {
+  background: #181818;
+  border: 1px solid #333;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.viewer-instruction {
+  text-align: center;
+  color: #aaa;
+  padding: 15px;
+  font-size: 13px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #888;
+  font-size: 12px;
+}
+
+@media (max-width: 750px) {
+  .main-container {
+    grid-template-columns: 1fr;
+    padding: 35px 5%;
+  }
+
+  .navbar span {
+    font-size: 9px;
+  }
+}
