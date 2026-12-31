@@ -1,0 +1,254 @@
+.recommendation-showroom {
+  width: 100%;
+  padding: 35px 20px;
+  color: white;
+  background: #080808;
+  text-align: center;
+}
+
+.recommendation-showroom > h2 {
+  margin-bottom: 8px;
+  color: #b5ff00;
+  font-size: 17px;
+  letter-spacing: 1px;
+}
+
+.recommendation-showroom > h3 {
+  margin: 16px 0 10px;
+  color: #b5ff00;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.recommendation-details {
+  margin: 25px auto;
+  padding: 25px;
+  max-width: 500px;
+  border: 1px solid #b5ff00;
+  border-radius: 18px;
+  background: #151515;
+  text-align: left;
+}
+
+.recommendation-details .ai-label {
+  display: inline-block;
+  margin-bottom: 8px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.recommendation-details h2 {
+  margin-bottom: 8px;
+  font-size: 20px;
+}
+
+.recommendation-details h3 {
+  color: #b5ff00;
+}
+
+.product-information p {
+  margin-top: 5px;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.ai-explanation {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid #3c3c3c;
+}
+
+.ai-explanation h3 {
+  margin-bottom: 7px;
+  font-size: 12px;
+}
+
+.ai-explanation p {
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.similarity-section {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid #3c3c3c;
+  font-size: 12px;
+}
+
+.score-track {
+  height: 8px;
+  margin: 8px 0;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #393939;
+}
+
+.score-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: #b5ff00;
+}
+
+.similarity-section > strong {
+  color: #b5ff00;
+}
+
+.similarity-section small {
+  display: block;
+  margin-top: 6px;
+  color: #aaa;
+  font-size: 10px;
+  line-height: 1.4;
+}
+
+.recommendation-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.recommendation-list button {
+  background: #222;
+  border: 1px solid #555;
+  color: white;
+  padding: 12px 20px;
+  cursor: pointer;
+  border-radius: 10px;
+}
+
+.recommendation-list button.active-shoe {
+  background: #b5ff00;
+  color: black;
+  border-color: #b5ff00;
+}
+
+.recommendation-list button:hover {
+  border-color: #b5ff00;
+}
+
+.recommendation-list button:focus-visible {
+  outline: 2px solid #b5ff00;
+  outline-offset: 2px;
+}
+
+.recommendation-details {
+  margin-top: 18px;
+  padding: 18px;
+  background: rgba(181, 255, 0, 0.05);
+  border: 1px solid rgba(181, 255, 0, 0.4);
+  border-radius: 14px;
+}
+
+.ai-label {
+  display: inline-block;
+  color: #b5ff00;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.recommendation-details h2 {
+  color: #b5ff00;
+  font-size: 21px;
+  margin-bottom: 8px;
+}
+
+.recommendation-details h3 {
+  color: white;
+  margin-bottom: 14px;
+}
+
+.product-information p {
+  color: #dddddd;
+  font-size: 13px;
+  margin: 9px 0;
+  line-height: 1.5;
+}
+
+.product-information strong {
+  color: #b5ff00;
+}
+
+.ai-explanation {
+  margin-top: 18px;
+  padding: 13px;
+  background: rgba(181, 255, 0, 0.08);
+  border-radius: 10px;
+}
+
+.ai-explanation h3 {
+  color: #b5ff00;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.ai-explanation p {
+  color: #eeeeee;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.similarity-section {
+  margin-top: 18px;
+}
+
+.similarity-section p {
+  color: white;
+  font-size: 13px;
+  margin-bottom: 9px;
+}
+
+.similarity-section strong {
+  display: block;
+  color: #b5ff00;
+  margin-top: 8px;
+  font-size: 18px;
+}
+
+.similarity-section small {
+  display: block;
+  color: #999999;
+  font-size: 10px;
+  margin-top: 6px;
+  line-height: 1.5;
+}
+
+.score-track {
+  height: 8px;
+  background: #303030;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.score-fill {
+  height: 100%;
+  background: #b5ff00;
+  border-radius: 10px;
+  transition: width 0.5s ease;
+}
+
+.recommendation-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.recommendation-list button {
+  padding: 11px;
+  color: white;
+  background: #202528;
+  border: 1px solid #444;
+  border-radius: 8px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.recommendation-list button.active-shoe {
+  color: #b5ff00;
+  border-color: #b5ff00;
+  background: rgba(181, 255, 0, 0.1);
+}

@@ -4,111 +4,171 @@
   box-sizing: border-box;
 }
 
-body {
-  background: #101010;
-  color: white;
-  font-family: Arial, sans-serif;
-}
-
-.app {
-  min-height: 100vh;
-}
-
-.navbar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 25px 7%;
-  border-bottom: 1px solid #333;
-}
-
-.navbar h2 {
-  letter-spacing: 3px;
-}
-
-.navbar span {
-  color: #aaa;
-  font-size: 12px;
-}
-
-.main-container {
-  min-height: 75vh;
-  display: grid;
-  grid-template-columns: 0.8fr 1.2fr;
-  align-items: center;
-  padding: 50px 7%;
-  gap: 30px;
-}
-
-.tag {
-  color: #aaa;
-  font-size: 12px;
-  letter-spacing: 3px;
-}
-
-.shoe-info h1 {
-  font-size: clamp(35px, 5vw, 60px);
-  margin: 25px 0;
-}
-
-.category {
-  color: #aaa;
-  margin-bottom: 20px;
-}
-
-.description {
-  color: #bbb;
-  line-height: 1.8;
-  max-width: 400px;
-  margin-bottom: 30px;
-}
-
-.shoe-info label {
-  display: block;
-  font-size: 12px;
-  margin-bottom: 12px;
-  letter-spacing: 2px;
-}
-
-.shoe-info select {
-  padding: 15px;
+html,
+body,
+#root {
   width: 100%;
-  max-width: 350px;
-  background: #222;
-  color: white;
-  border: 1px solid #555;
-  border-radius: 5px;
-  cursor: pointer;
-}
-
-.viewer-container {
-  background: #181818;
-  border: 1px solid #333;
-  border-radius: 12px;
+  height: 100%;
   overflow: hidden;
 }
 
-.viewer-instruction {
-  text-align: center;
-  color: #aaa;
-  padding: 15px;
-  font-size: 13px;
+.main {
+  width: 100%;
+  height: 100vh;
+  background: #050609;
+  position: relative;
 }
 
-footer {
-  text-align: center;
-  padding: 25px;
-  color: #888;
-  font-size: 12px;
+.showroom {
+  width: 100%;
+  height: 100%;
 }
 
-@media (max-width: 750px) {
-  .main-container {
-    grid-template-columns: 1fr;
-    padding: 35px 5%;
+.showroom-scene {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.recommendation-panel {
+  position: fixed;
+  top: 90px;
+  right: 20px;
+  z-index: 20;
+  width: 300px;
+  max-height: 75vh;
+  overflow-y: auto;
+  padding: 20px;
+  color: white;
+  background: rgba(15, 15, 15, 0.94);
+  border: 1px solid #b5ff00;
+  border-radius: 16px;
+  backdrop-filter: blur(15px);
+  font-family: Arial, sans-serif;
+}
+
+.error {
+  color: #ff5555;
+}
+
+@media (max-width: 600px) {
+  .recommendation-panel {
+    top: auto;
+    right: 10px;
+    bottom: 45px;
+    left: 10px;
+    width: auto;
+    max-height: 55vh;
+    padding: 14px;
   }
 
-  .navbar span {
-    font-size: 9px;
+}
+
+.instructions {
+  position: absolute;
+  bottom: 22px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #b5ff00;
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  letter-spacing: 3px;
+  pointer-events: none;
+}
+
+/* SOLE AI interaction fix */
+
+.showroom-scene {
+  position: relative;
+  isolation: isolate;
+}
+
+.showroom-scene canvas {
+  position: relative;
+  z-index: 0;
+}
+
+.recommendation-panel {
+  position: fixed;
+  z-index: 100;
+  pointer-events: none;
+}
+
+.recommendation-panel button,
+.recommendation-panel input,
+.recommendation-panel select,
+.recommendation-panel textarea,
+.recommendation-panel .recommendation-list {
+  pointer-events: auto;
+}
+
+.intro-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  pointer-events: none;
+  animation: introFade 0.8s ease 5s forwards;
+}
+
+.intro-brand {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #b5ff00;
+  font-size: clamp(35px, 7vw, 75px);
+  font-weight: 900;
+  letter-spacing: 5px;
+  text-align: center;
+  text-shadow: 0 0 25px #b5ff00;
+  opacity: 0;
+  animation: brandReveal 1.2s ease 2.5s forwards;
+  font-family: Arial, sans-serif;
+}
+
+.intro-brand span {
+  display: block;
+  margin-top: 15px;
+  color: white;
+  font-size: clamp(10px, 2vw, 16px);
+  letter-spacing: 5px;
+  font-weight: normal;
+}
+
+.skip-intro {
+  position: absolute;
+  right: 25px;
+  bottom: 25px;
+  pointer-events: auto;
+  padding: 12px 20px;
+  color: #b5ff00;
+  background: rgba(5, 6, 9, 0.8);
+  border: 1px solid #b5ff00;
+  border-radius: 30px;
+  cursor: pointer;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+.skip-intro:hover {
+  color: black;
+  background: #b5ff00;
+}
+
+@keyframes brandReveal {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -40%);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+  }
+}
+
+@keyframes introFade {
+  to {
+    opacity: 0;
+    visibility: hidden;
   }
 }
